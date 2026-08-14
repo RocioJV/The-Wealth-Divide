@@ -136,6 +136,49 @@ The dataset is provided by the **World Bank** and contains global development da
 
 > Dataset source: [The World Bank — World Development Indicators on Kaggle](https://www.kaggle.com/datasets/theworldbank/world-development-indicators)
 
+### Files used
+Although the original dataset contains multiple files, this project only uses the following two files:
+- `WDICountry.csv`
+- `WDICsv.csv`
+
+You do **not** need any of the other files from the Kaggle dataset to run this project.
+
+### Running the Jupyter Notebook
+
+1. Download the **World Development Indicators** dataset from Kaggle:
+   
+   https://www.kaggle.com/datasets/theworldbank/world-development-indicators
+
+2. Place the following two files in the **same folder as the Jupyter Notebook**:
+
+```text
+Project/
+├── Project2_MapAggregation.ipynb
+├── WDICountry.csv
+└── WDICsv.csv
+
+## Requirements
+To run this project, you will need:
+- Python 3
+- Jupyter Notebook or JupyterLab
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Plotly
+
+## How to run
+1. Download the dataset
+
+2. add the required files
+- `WDICountry.csv`
+- `WDICsv.csv`
+
+3. open the file using Jupyter Notebook, JupyterLab, VS Code, or another compatible environment.
+
+4. Run the notebook cells from top to bottom. 
+
+
 
 
 
