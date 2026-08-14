@@ -1,7 +1,5 @@
 # The-Wealth-Divide
 
-# World Development Indicators
-
 A data visualization project exploring global economic inequality and human development using the World Bank's World Development Indicators dataset.
 
 ## 1. Project Overview
